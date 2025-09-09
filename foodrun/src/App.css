@@ -1,6 +1,6 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
 
 .bg-white-pink {
   background-color: #FFE5E5;
@@ -15,9 +15,11 @@
    background-color: #FFE6E6;
 }
 .bg-small-pink {
-  background-color: #FF7E70
+  background-color: #FF7E70;
 }
-.text-light-pink,
+
+/* Correction du sélecteur isolé .text-light-pink */
+.text-light-pink { color: #FFCCCC; }
 
 .text-soft-red { color: #FF8080; }
 .text-medium-red {
@@ -25,7 +27,7 @@
 }
 
 .text-soft-cool-red {
-  color: "#FFE6E6";
+  color: #FFE6E6;
 }
 .bg-small-gray {
   background: linear-gradient(180deg, #FFFFFF 0%, #F7F8FE 100%);
@@ -52,15 +54,15 @@ body {
 }
 
 button:hover,
- button:focus,
- button:focus-visible {
+button:focus,
+button:focus-visible {
   border-color: #FF8080;
   outline: #FF8080;
 }
 
 #orders button:hover,
 #orders button:focus,
-#orders button:focus-visible
+#orders button:focus-visible,
 #orders button {
   border-color: #FF8080;
   outline: #FF8080;
